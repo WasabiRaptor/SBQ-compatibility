@@ -8,6 +8,8 @@
 	"friendlyName" : "Starbecue Compatibility Patches",
 	"priority" : 9999,
 	"includes" : [
+		"Starbecue",
+
 		"wr_races", "wr_pokemon",
 
 		"Umbreon Race Mod", "Avali", "novalirace", "Gnolls", "lucario", "The Crylik Race [BETA]", "The Crylik Race",
