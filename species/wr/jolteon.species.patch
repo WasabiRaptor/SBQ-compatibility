@@ -174,10 +174,24 @@
 
 		},
 		"sbq/flareon_tail.png" : {
-			"sourceImage" : "/humanoid/wr/flareon/tail.png"
+			"sourcePalette" : "/species/wr/flareon.species:baseColorPalette",
+			"sourceImage" : "/humanoid/wr/flareon/tail.png",
+			"remapDirectives": [
+				[
+					"secondary",
+					"secondary"
+				]
+			]
 		},
 		"sbq/infused/flareon_tail.png" : {
-			"sourceImage" : "/humanoid/wr/flareon/tail.png"
+			"sourcePalette" : "/species/wr/flareon.species:baseColorPalette",
+			"sourceImage" : "/humanoid/wr/flareon/tail.png",
+			"remapDirectives": [
+				[
+					"secondary",
+					"primary"
+				]
+			]
 		},
 		"sbq/vaporeon_tail.png" : {
 			"sourcePalette" : "/species/wr/vaporeon.species:baseColorPalette",
