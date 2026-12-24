@@ -88,3 +88,4 @@ This mod includes patches for the species below to add compatibility, it should 
 - [Expie](https://steamcommunity.com/sharedfiles/filedetails/?id=3740344040) : expie
 - [Merlings](https://steamcommunity.com/sharedfiles/filedetails/?id=3287386033) : duramerling
 - [Sharklings](https://steamcommunity.com/sharedfiles/filedetails/?id=3287386033) : durasharkling
+- [Harpy](https://steamcommunity.com/sharedfiles/filedetails/?id=1397762812) : harpy
